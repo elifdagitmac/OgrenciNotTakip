@@ -5,9 +5,10 @@ Görsel Programlama dersi projesi olarak geliştirilmiş, C# Windows Forms masa�
 ## Özellikler
 
 - Öğrenci ekleme, güncelleme ve silme
-- Vize ve final notundan ortalama hesaplama (vize %40, final %60)
+- Vize, final ve proje notundan ortalama hesaplama
+- Not oranlarını (vize / final / proje yüzdesi) öğretmenin kendisinin belirlemesi; toplam 100 olmalı, ayarlar veri tabanında saklanır (varsayılan: vize %40, final %60, proje %0)
 - Geçti / Kaldı durumunu otomatik gösterme (ortalama 50 ve üstü: Geçti)
-- Giriş kontrolleri: ad ve soyad sadece harf, notlar 0-100 arası sayı olmalı
+- Giriş kontrolleri: ad ve soyad sadece harf, notlar 0-100 arası sayı olmalı, oranların toplamı 100 olmalı
 - Tablodan satır seçince bilgilerin kutulara gelmesi
 
 ## Kullanılan Teknolojiler
@@ -25,7 +26,7 @@ Görsel Programlama dersi projesi olarak geliştirilmiş, C# Windows Forms masa�
 2. `OgrenciNotTakip.csproj` dosyasını Visual Studio 2022 ile aç.
 3. **F5** ile çalıştır. SQLite paketi otomatik yüklenir (internet gerekir).
 
-Veritabanı dosyası (`ogrenci.db`) ilk çalıştırmada otomatik oluşturulur.
+Veritabanı dosyası (`ogrenci.db`) ilk çalıştırmada otomatik oluşturulur. İçinde `Ogrenciler` (öğrenci bilgileri ve notlar) ve `Ayarlar` (not oranları) tabloları bulunur.
 
 ## Proje Yapısı
 
